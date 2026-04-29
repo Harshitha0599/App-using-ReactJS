@@ -7,21 +7,30 @@ import './App.css'
 import Home from './Components/Home'
 import About from './Components/About'
 import Contact from './Components/Contact'
-import Login from './Components/Login'
+import Projects from './Components/Projects'
+import Skills from './Components/Skills'
 
 function App() {
-  const [count, setCount] = useState(0)
+  //const [count, setCount] = useState(0)
 
   return (
-    <div>
-      <h1>Helloo</h1>
-      <Login />
-      <Home/>
-      <About/>
-      <Login/>
-      <Contact/>
-    </div>
-     
+    // <div>
+    //   <h1>Helloo</h1>
+    //   <Login />
+    //   <Home/>
+    //   <About/>
+    //   <Login/>
+    //   <Contact/>
+    // </div>
+    //Fragments 
+    <>
+    <h1>REACT APP</h1>
+    <Home/>
+    <About/>
+    <Projects/>
+    <Skills/>
+    <Contact/>
+    </>
   )
 }
 
